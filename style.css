@@ -37,6 +37,20 @@
   --font-weight-p: normal;
 }
 
+body {
+  background-image: url("assets/bg-image.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+#page {
+  max-width: 80rem;
+  padding: 2.4rem;
+  margin: 4.8rem auto;
+  background-color: var(--surface-color);
+  border-radius: 2.4rem;
+}
+
 /* Estilos tipográficos */
 h1 {
   font-size: var(--font-size-h1);
@@ -57,4 +71,8 @@ p {
   line-height: var(--line-height-p);
   font-family: var(--font-family-p);
   font-weight: var(--font-weight-p);
+}
+
+#main-img {
+  border-radius: 1rem;
 }
