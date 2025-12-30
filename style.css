@@ -9,6 +9,7 @@
 :root {
   /* Base */
   font-size: 62.5%;
+  font-family: alice, sans-serif;
 
   /* Cores */
   --background-color: #573824;
@@ -51,6 +52,23 @@ body {
   border-radius: 2.4rem;
 }
 
+#main-img {
+  width: 100%;
+  border-radius: 1rem;
+}
+
+main {
+  padding: 2.4rem;
+
+  display: flex;
+  flex-direction: column;
+  gap: 2.4rem;
+}
+
+#about p + p {
+  margin-top: 1.2rem;
+}
+
 /* Estilos tipográficos */
 h1 {
   font-size: var(--font-size-h1);
@@ -66,13 +84,23 @@ h2 {
   font-weight: var(--font-weight-h2);
 }
 
+h1,
+h2 {
+  margin-bottom: 0.4rem;
+}
+
+ul {
+  padding-left: 2.4rem;
+}
+
+ul li {
+  font-size: var(--font-size-p);
+  line-height: var(--line-height-p);
+}
+
 p {
   font-size: var(--font-size-p);
   line-height: var(--line-height-p);
   font-family: var(--font-family-p);
   font-weight: var(--font-weight-p);
-}
-
-#main-img {
-  border-radius: 1rem;
 }
