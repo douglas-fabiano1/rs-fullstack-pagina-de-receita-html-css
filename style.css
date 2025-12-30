@@ -39,16 +39,17 @@
 }
 
 body {
-  background-image: url("assets/bg-image.jpg");
+  background-color: var(--background-color);
+  background-image: url("assets/bg-image.png");
   background-size: cover;
   background-repeat: no-repeat;
 }
 
 #page {
   max-width: 80rem;
-  padding: 2.4rem;
-  margin: 4.8rem auto;
   background-color: var(--surface-color);
+  margin: 4.8rem auto 2.8rem;
+  padding: 2.4rem;
   border-radius: 2.4rem;
 }
 
@@ -103,4 +104,14 @@ p {
   line-height: var(--line-height-p);
   font-family: var(--font-family-p);
   font-weight: var(--font-weight-p);
+}
+
+footer {
+  color: #f0e8c2;
+  padding-bottom: 4.8rem;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.4rem;
 }
